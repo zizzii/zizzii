@@ -1,8 +1,8 @@
 # Zihan Hu
 
-**Computer Engineering** · Politecnico di Milano
+**2nd-year Computer Engineering student** · Politecnico di Milano
 
-Building at the intersection of systems engineering and artificial intelligence — from low-level model internals to full-stack AI applications.
+> *"In theory, theory and practice are the same. In practice, my model diverges."*
 
 ---
 
