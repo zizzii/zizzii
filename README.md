@@ -1,6 +1,6 @@
 # Zihan Hu
 
-**2nd-year Computer Engineering student** · Politecnico di Milano
+**3nd-year Computer Engineering student** · Politecnico di Milano
 
 > *"In theory, theory and practice are the same. In practice, my model diverges."*
 
